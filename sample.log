@@ -1,0 +1,3 @@
+192.0.2.1 - - [05/Dec/2026:11:00:00 +0000] "GET /index HTTP/1.1" 200 123 "https://unknown.example/" "ExampleBrowser"
+192.0.2.2 - - [05/Dec/2026:11:01:00 +0000] "GET /.env HTTP/1.1" 404 12 "-" "ExampleBrowser"
+192.0.2.3 - - [05/Dec/2026:11:02:00 +0000] "GET /home HTTP/1.1" 200 50 "https://example.com/" "ExampleBrowser"
